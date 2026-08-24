@@ -1,0 +1,15 @@
+[Desktop Entry]
+
+Type=Application
+
+Name=Escape Quest
+
+Comment=A text-based RPG where you attempt to escape a strange new land.
+
+Path=/opt/EscapeQuest
+
+Exec=python3 src/main.py
+
+Terminal=true
+
+Categories=Game
